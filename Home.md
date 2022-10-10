@@ -1,6 +1,6 @@
 ## Welcome to the SWE 573 Project Wiki!
 
-#### List of Work done week by week
+
 
 
 | Weeks | Worked On | Tutorial Links | Duration |
@@ -10,7 +10,8 @@
 ####  First Week's Control List
 - [x] Github repository for SWE 573 is created.
 - [x] ReadME.md is modified.
-
+- [x] Issue is created and assigned to myself.
+- [x] A wiki page is created to document for Github and Wikidata research.
 
 
 **Links**
