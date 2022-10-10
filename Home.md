@@ -1,5 +1,12 @@
 ## Welcome to the SWE 573 Project Wiki!
 
+#### List of 
+
+
+| Weeks | Worked On | Used Links | Duration |
+|--|--|--|--|
+| 1. Week | Git, Github, Wiki, Wikidata, Issues  | https://www.youtube.com/playlist?list=PLPrHLaayVkhnNstGIzQcxxnj6VYvsHBHy | 4 hours |
+
 **Links**
 
 * [Issues](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/issues)
