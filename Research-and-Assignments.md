@@ -8,7 +8,7 @@
 > <p>Git offers feature branches, unlike centralized version control systems. This means that every software engineer on the team can dedicate a feature branch that provides an isolated local repository to make changes to the code.Feature branches do not affect the master branch where the original project code is located. Once the changes are made and the updated code is ready, the feature branch can be merged into the master branch, this way the changes made to the project become active.</p>
 > <p> If Git is the heart of GitHub, the Hub is its soul. The hub on GitHub is what turns the command line, like Git, into the largest social network for developers. Apart from contributing to a specific project, GitHub provides its users with the opportunity to socialize with like-minded people. You can follow people and watch what they do or who they connect with. </p>
 
-### Simple GIT Commands  
+#### Simple GIT Commands  
 * git config 
 
 One of the most used git commands, email, username and file format etc. git config, which can be used to set user-specific configuration values such as the preferred algorithm for For example, the following command can be used to set up email:
