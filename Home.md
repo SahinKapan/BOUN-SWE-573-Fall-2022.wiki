@@ -10,7 +10,7 @@
 ####  First Week's Control List
 - [x] Github repository for SWE 573 is created.
 - [x] ReadME.md is modified.
-- [x] Issue is created and assigned to myself.
+- [x] Issue is created and assigned to myself and obligation label is created for customization.
 - [x] A wiki page is created to document for Github and Wikidata research.
 
 
