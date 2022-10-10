@@ -2,7 +2,7 @@
 
 ## First Week Assignments
 
-* ### What is Github?
+### What is Github?
 
 > <p>GitHub is a cloud-based service that hosts a version control system (VCS) called Git. It allows developers to collaborate and make changes on collaborative projects while tracking their progress in detail.</p>
 > <p>Git offers feature branches, unlike centralized version control systems. This means that every software engineer on the team can dedicate a feature branch that provides an isolated local repository to make changes to the code.Feature branches do not affect the master branch where the original project code is located. Once the changes are made and the updated code is ready, the feature branch can be merged into the master branch, this way the changes made to the project become active.</p>
