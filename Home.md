@@ -5,7 +5,7 @@
 
 | Weeks | Worked On | Used Links | Duration |
 |--|--|--|--|
-| 1. Week | Git, Github, Wiki, Wikidata, Issues  | https://www.youtube.com/playlist?list=PLPrHLaayVkhnNstGIzQcxxnj6VYvsHBHy , https://www.youtube.com/watch?v=4B0XNThjO0E&t=197s | 4 hours |
+| 1. Week | Git, Github, Wiki, Wikidata, Issues  | https://www.youtube.com/playlist?list=PLPrHLaayVkhnNstGIzQcxxnj6VYvsHBHy , https://www.youtube.com/watch?v=4B0XNThjO0E&t=197s | 6 hours |
 
 **Links**
 
