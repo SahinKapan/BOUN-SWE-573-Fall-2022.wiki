@@ -115,7 +115,7 @@ The git merge command is used to merge a branch into the active branch. Use of:
 
 > <p>Wikidata is a free, collaborative, multilingual, secondary database project that collects organized information to support Wikipedia, Wikimedia Commons, other wikis in the Wikimedia movement, and beyond.</p>
 
-## What does it mean?
+#### What does it mean?
 
 * **Free** : The data on Wikidata is released under the Creative Commons Public Domain Attribution 1.0 license, which allows the data to be used in many different areas. You may copy, modify and distribute data without asking permission, even for commercial purposes.
 
