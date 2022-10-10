@@ -1,11 +1,6 @@
 # Research and Assignments
 
-#### List of 
 
-
-| Weeks | Worked On | Used Links | Duration |
-|--|--|--|--|
-| 1. Week | Git, Github, Wiki, Wikidata, Issues  | https://www.youtube.com/playlist?list=PLPrHLaayVkhnNstGIzQcxxnj6VYvsHBHy | 4 hours |
 ## First Week Assignments
 
 ### What is Github?
