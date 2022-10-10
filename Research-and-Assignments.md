@@ -110,3 +110,23 @@ The git merge command is used to merge a branch into the active branch. Use of:
 ```
   git merge
 ```
+
+### What is Wikidata?
+
+> <p>Wikidata is a free, collaborative, multilingual, secondary database project that collects organized information to support Wikipedia, Wikimedia Commons, other wikis in the Wikimedia movement, and beyond.</p>
+
+## What does it mean?
+
+* **Free** : The data on Wikidata is released under the Creative Commons Public Domain Attribution 1.0 license, which allows the data to be used in many different areas. You may copy, modify and distribute data without asking permission, even for commercial purposes.
+
+* **Collaborative** : Data on Wikidata is entered and tracked by editors, who decide on content creation and management on Wikidata. Bots also enter data into Wikidata.
+
+* **Multilingual** : Modify, use, browse, and reevaluate are all multilingual. The entered data is instantly available in other languages; editing in any language is possible and encouraged.
+
+* **A secondary database** : Wikidata records not only data, but also the sources of that data and its links to other databases. This illustrates the diversity of available data and supports the concept of verifiability.
+
+* **Collecting structured data** : Being highly structured, it allows data to be easily reused by Wikimedia projects and third parties, and allows computers to process and "understand" this information.
+
+* **Support for Wikimedia wikis** : Wikidata helps Wikipedia with more maintainable infoboxes and links to other languages, thus reducing editing effort and increasing quality. Edits made in one language become available for all other languages.
+
+* **Anyone in the world** : Anyone can use Wikidata for various purposes using its application programming interface (API).
