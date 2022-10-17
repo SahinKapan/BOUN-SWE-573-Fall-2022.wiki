@@ -42,32 +42,35 @@ Kamil is a traveller. He wants to share the places he has visited, put photos ab
 
 1-) Users shall be able to register using their e-mail addresses and phone numbers.
 
-2-) Users shall be able to have a username that previous users did not have.
+2-) Users shall provide a secure password which is longer than 8 characters and includes one uppercase or one special character.
 
 3-) Users shall confirm their e-mail addresses.
 
 4-) Users shall change username, password.
 
-5-) Users shall have 
+5-) Users shall be able to have a username that previous users did not have.
 
-6-) Will the number of shares of the user be limited?
+6-) Users shall be able to make their records public or private.
 
-7-) If sharing is limited, what will its memory be?
+7-) Users shall be able to classify their records according to the content.
 
-8-) Will registration options such as Google login, facebook login be active in the application?
+8-) User shall search contents by keywords on home page.
 
-9-) Will there be a premium subscription to keep the information in more apps? 
+9-) User shall delete any content they want.
 
-10-) Will people be able to see what each other is recording in the app?
+10-) The application language shall be English.
 
-11-) Will recordings of any content be allowed?
+11-) Users shall be able to add profile picture.
 
-12-) What type of content can be saved if not allowed?
+12-) Users shall have 100 MB memory to save files etc.
 
-13-) Will the login information be kept in the local memory after one login or will it be necessary to enter a username and password each time?
+13-) The system shall run on AWS.
 
-14-) What to do so that a person does not register with other e-mails? 
+14-) Django shall be used as framework.
 
-15-) URL of content such as video, photo will be put or will the video and photo itself be put? 
+15-) In the application, html, css, javascript and python programming languages ​​shall be used.
 
-16-) Will the quality dimensions be reduced if the videos and photos themselves are to be uploaded?
+16-) When user is authorized, the user shall view someone else's page.
+
+
+
