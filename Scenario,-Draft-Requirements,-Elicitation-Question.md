@@ -7,18 +7,33 @@ Kamil is a traveller. He wants to share the places he has visited, put photos ab
 ### Elicitation Questions:
 
 1-) What will be the main color of the web page?
+
 2-) Which users will the application be for?
+
 3-) Will it be just a website or a mobile app?
+
 4-) Will it be mandatory to be a member of the application?
+
 5-) Which programming languages ​​will be used in the application?
+
 6-) Will the number of shares of the user be limited?
+
 7-) If sharing is limited, what will its memory be?
+
 8-) Will registration options such as Google login, facebook login be active in the application?
+
 9-) Will there be a premium subscription to keep the information in more apps? 
+
 10-) Will people be able to see what each other is recording in the app?
+
 11-) Will recordings of any content be allowed?
+
 12-) What type of content can be saved if not allowed?
+
 13-) Will the login information be kept in the local memory after one login or will it be necessary to enter a username and password each time?
+
 14-) What to do so that a person does not register with other e-mails? 
+
 15-) URL of content such as video, photo will be put or will the video and photo itself be put? 
+
 16-) Will the quality dimensions be reduced if the videos and photos themselves are to be uploaded?
