@@ -72,5 +72,7 @@ Kamil is a traveller. He wants to share the places he has visited, put photos ab
 
 16-) When user is authorized, the user shall view someone else's page.
 
+17-) Users shall be able to share invitation link to others.
+
 
 
