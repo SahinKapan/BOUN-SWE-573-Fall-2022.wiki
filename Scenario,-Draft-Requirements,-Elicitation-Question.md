@@ -18,3 +18,7 @@ Kamil is a traveller. He wants to share the places he has visited, put photos ab
 * Will people be able to see what each other is recording in the app?
 * Will recordings of any content be allowed?
 * What type of content can be saved if not allowed?
+* Will the login information be kept in the local memory after one login or will it be necessary to enter a username and password each time?
+* What to do so that a person does not register with other e-mails? 
+* URL of content such as video, photo will be put or will the video and photo itself be put? 
+* Will the quality dimensions be reduced if the videos and photos themselves are to be uploaded?
