@@ -20,4 +20,6 @@
 
 * [First Week](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/Research-and-Assignments#first-week-assignments)
 
+* [Second Week](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/Scenario,-Elicitation-Question,-Draft-Requirements)
+
 
