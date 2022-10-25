@@ -1,7 +1,7 @@
 * Sign Up Page
 
 <img width="1105" alt="Sign Up Page" src="https://user-images.githubusercontent.com/59448686/197797080-b809967c-1406-41e2-ab3f-33339a11d316.png">
-
+> 
 
 * Login Page
 
