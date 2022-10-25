@@ -23,4 +23,5 @@
 
 * [Second Week](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/Scenario,-Elicitation-Question,-Draft-Requirements)
 
+* [Third Week](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/Mock-up-Screens)
 
