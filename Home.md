@@ -9,11 +9,7 @@
 | 2. Week | Scenario, Elicitation Question, Draft Requirements  | https://www.bridging-the-gap.com/what-questions-do-i-ask-during-requirements-elicitation/ | 3 hours |
 | 3. Week | Mock Up Screens | https://balsamiq.com/wireframes/desktop/# | 4 hours |
 
-####  First Week's Control List
-- [x] Github repository for SWE 573 is created.
-- [x] ReadME.md is modified.
-- [x] Issue is created and assigned to myself and obligation label is created for customization.
-- [x] A wiki page is created to document for Github and Wikidata research.
+
 
 
 **Links**
