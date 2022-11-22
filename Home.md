@@ -1,24 +1,19 @@
 ## Welcome to the SWE 573 Project Wiki!
 
 
-
-
-| Weeks | Worked On | Tutorial Links | Duration |
-|--|--|--|--|
-| 1. Week | Git, Github, Wiki, Wikidata, Issues  | https://www.youtube.com/playlist?list=PLPrHLaayVkhnNstGIzQcxxnj6VYvsHBHy , https://www.youtube.com/watch?v=4B0XNThjO0E&t=197s | 6 hours |
-| 2. Week | Scenario, Elicitation Question, Draft Requirements  | https://www.bridging-the-gap.com/what-questions-do-i-ask-during-requirements-elicitation/ | 3 hours |
-| 3. Week | Mock Up Screens | https://balsamiq.com/wireframes/desktop/# | 4 hours |
-
-
-
-
 **Links**
 
-* [Issues](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/issues)
+* [Time and week schedule](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/1.Time-and-week-schedule)
 
-* [First Week](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/Research-and-Assignments#first-week-assignments)
+* [Research and Assignments](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/2.Research-and-Assignments)
 
-* [Second Week](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/Scenario,-Elicitation-Question,-Draft-Requirements)
+* [User Scenario](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/3.User-Scenario)
 
-* [Third Week](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/Mock-up-Screens)
+* [Elicitation Questions](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/4.Elicitation-Questions)
+
+* [Requirements](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/5.Requirements)
+
+* [Mock up Screens](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/6.Mock-up-Screens)
+
+* [Django](https://github.com/SahinKapan/BOUN-SWE-573-Fall-2022/wiki/7.-Django)
 
