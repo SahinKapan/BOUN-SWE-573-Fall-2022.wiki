@@ -1,5 +1,7 @@
 ## Welcome to the SWE 573 Project Wiki!
 
+#### This repository contains a set of Wiki Pages that provide information about the SWE573 course offered at Boğaziçi University during the Fall Semester of 2022. These pages will include details about the research and analysis conducted as part of a web-based project focused on collecting and aggregating users' social and interactive media activity. This page was created by [Sahin Kapan](https://github.com/SahinKapan) under the supervision of [Suzan Uskudarli](https://github.com/uskudarli).
+
 
 **Links**
 
